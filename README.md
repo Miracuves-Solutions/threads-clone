@@ -3,7 +3,7 @@
 [![Live Demo](https://img.shields.io/badge/Live_Demo-Try_Now-e8344f?style=for-the-badge)](https://mxthreads.mimeld.com)
 [![Website](https://img.shields.io/badge/Solution_Page-miracuves.com-0b0b10?style=for-the-badge)](https://miracuves.com/threads-clone/)
 [![Delivery](https://img.shields.io/badge/Go_Live-6_Working_Days-2ecc8f?style=for-the-badge)](https://miracuves.com/threads-clone/#pricing)
-[![Support](https://img.shields.io/badge/Support-60_Days_+_12mo_Updates-blue?style=for-the-badge)](https://miracuves.com/facts/)
+[![Support](https://img.shields.io/badge/Support-60_Days_+_12mo_Updates-blue?style=for-the-badge)](https://miracuves.com/threads-clone/#included)
 
 **mxthreads** is a production-ready, white-label Threads clone: a complete social network with feeds, threads, DMs, and creator monetization — delivered with **100% source code ownership** in **6 working days**.
 
@@ -80,10 +80,10 @@ Custom social platforms run $80k–$400k and 5–9 months. A proven white-label 
 ## 📚 Resources
 
 - 📖 [Threads Clone — Full Solution Page](https://miracuves.com/threads-clone) (features, pricing, demos, FAQ)
-- 💰 [How Much Does a Social Network App Cost in 2026?](https://miracuves.com/threads-clone#pricing) pricing breakdown & what's included
-- 📝 [Best Threads Clone Script in 2026](https://miracuves.com/threads-clone/blog/) features, pricing & launch guide
-- 🧠 [Why Federated Networks Are the Future of Social](https://miracuves.com/threads-clone/blog/) ActivityPub & the open social graph
-- ✅ [Miracuves Facts & Claims Ledger](https://miracuves.com/threads-clone/facts/) every claim we make, verified
+- 💰 [How Much Does a Social Network App Cost in 2026?](https://miracuves.com/threads-clone#features) pricing breakdown & what's included
+- 📝 [Best Threads Clone Script in 2026](https://miracuves.com/threads-clone#features) features, pricing & launch guide
+- 🧠 [Why Federated Networks Are the Future of Social](https://miracuves.com/threads-clone#features) ActivityPub & the open social graph
+- ✅ [Miracuves Facts & Claims Ledger](https://miracuves.com/threads-clone#faq) every claim we make, verified
 
 ## 🏢 About Miracuves
 
